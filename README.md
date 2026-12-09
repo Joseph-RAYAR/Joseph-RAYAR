@@ -49,17 +49,52 @@
 
 ---
 
-### 🏆 Certifications & Academic Background
+### 🏢 Vendor Products, Cloud & Security Platforms Used
 
-| Credential / Degree | Institution | Year | Verify |
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_%26_Data-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild" />
+  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking Academy" />
+  <img src="https://img.shields.io/badge/Google_Cloud_Platform-Compute_Engine-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" />
+  <img src="https://img.shields.io/badge/Cloudflare-Pages_%7C_DNS_%7C_TLS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker-Hardened_Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Aqua_Trivy-CycloneDX_SBOM-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Aqua Security Trivy" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD_%40sha256-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/ISRO_IIRS-Cloud_GIS_%26_NMAP-F97316?style=for-the-badge&logoColor=white" alt="ISRO IIRS" />
+  <img src="https://img.shields.io/badge/Google_Skillshop-Analytics_Certified-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
+  <img src="https://img.shields.io/badge/Microsoft_Active_Directory-Systems_%26_Auth-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Active Directory" />
+  <img src="https://img.shields.io/badge/Enablers.io-Agile_%26_Scrum-7C3AED?style=for-the-badge&logoColor=white" alt="Enablers Agile" />
+  <img src="https://img.shields.io/badge/ICMBNT_2025-Research_Author-0F172A?style=for-the-badge&logoColor=white" alt="ICMBNT 2025" />
+</p>
+
+---
+
+### 🎖️ Verified Digital Badges & Credentials Gained
+
+<p align="center">
+  <a href="https://www.credly.com/badges/1dc593fb-c815-4dc1-8398-55de21917b4b/linked_in_profile" title="Cisco — Introduction to Cybersecurity (Verify on Credly)">
+    <img src="./badges/cisco-cyber.png" width="138" alt="Cisco Introduction to Cybersecurity Badge" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/8b04f23e-7494-40d2-b4de-67a491fe18e7/linked_in_profile" title="IBM SkillsBuild — AI Fundamentals (Verify on Credly)">
+    <img src="./badges/ibm-ai.png" width="138" alt="IBM AI Fundamentals Badge" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/4d6c7308-869b-4992-87a8-a12aa3c3b2d2/linked_in_profile" title="IBM SkillsBuild — Data Fundamentals (Verify on Credly)">
+    <img src="./badges/ibm-data.png" width="138" alt="IBM Data Fundamentals Badge" />
+  </a>
+</p>
+
+| Credential / Badge / Degree | Issuer | Date | Verify |
 | :--- | :--- | :---: | :---: |
 | **M.Sc. Cybersecurity & Cloud Computing (A4)** | ESILV — Paris – La Défense | 2026 – Present | [Portfolio](https://www.josephrayar.me/education) |
-| **AI Fundamentals & Data Fundamentals** | IBM SkillsBuild | Dec 2026 | [Credentials](https://www.josephrayar.me/certifications/ibm-ai-fundamentals) |
-| **Google Analytics Certification** | Google Digital Academy | Dec 2026 | [Verify](https://www.josephrayar.me/certifications/google-analytics) |
-| **Agile Methodology (Scrum)** | Enablers.io | Dec 2026 | [Verify](https://www.josephrayar.me/certifications/enablers-agile) |
+| **AI Fundamentals: Foundations for Understanding AI** | IBM SkillsBuild (Credly) | Dec 2026 | [Credly Badge](https://www.credly.com/badges/8b04f23e-7494-40d2-b4de-67a491fe18e7/linked_in_profile) |
+| **Data Fundamentals** | IBM SkillsBuild (Credly) | Dec 2026 | [Credly Badge](https://www.credly.com/badges/4d6c7308-869b-4992-87a8-a12aa3c3b2d2/linked_in_profile) |
+| **Google Analytics Certification** | Google Digital Academy (Skillshop) | Dec 2026 | [Verify](https://skillshop.credential.net/cd82ba90-be4b-4efb-8114-adbf424dadb3) |
+| **Agile Methodology (Scrum)** | Enablers.io | Dec 2026 | [Certificate](https://www.josephrayar.me/certifications/enablers-agile) |
 | **ICMBNT-2025 Wireless Security Paper** | Society for Cyber Intelligent Systems | May 2025 | [Paper PDF](https://melangepublications.com/img/ICMBNT-25.pdf) |
-| **Introduction to Cybersecurity** | Cisco Networking Academy | Apr 2025 | [Certificate](https://www.josephrayar.me/certifications/cisco-cybersecurity) |
+| **Introduction to Cybersecurity** | Cisco Networking Academy (Credly) | Apr 2025 | [Credly Badge](https://www.credly.com/badges/1dc593fb-c815-4dc1-8398-55de21917b4b/linked_in_profile) |
 | **Geo-Data Sharing & Cyber Security** | ISRO — Indian Space Research Org. | Jan 2025 | [Certificate](https://www.josephrayar.me/certifications/isro-cybersecurity) |
+| **Python Industry Internship** | VEI Technologies Pvt Ltd | Sep 2023 | [Certificate](https://www.josephrayar.me/certifications/vei-python-internship) |
 | **B.Tech Information Technology** | Pondicherry University (Christ College) | 2021 – 2025 | [Education](https://www.josephrayar.me/education) |
 
 ---
