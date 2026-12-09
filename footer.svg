@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" fill="none">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="900" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a56db"/>
+      <stop offset="100%" stop-color="#0ea5b0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,38 Q220,2 450,34 T900,26 L900,100 L0,100 Z" fill="url(#footGrad)" fill-opacity="0.92"/>
+</svg>

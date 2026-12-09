@@ -1,10 +1,10 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a56db,100:0ea5b0&height=210&section=header&text=Joseph%20RAYAR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%26%20Cloud%20Computing%20%C2%B7%20ESILV%20Paris&descSize=20&descAlignY=60" alt="Joseph RAYAR Header" />
-</div>
+<p align="center">
+  <img width="100%" src="./header.svg" alt="Joseph RAYAR Header" />
+</p>
 
 <p align="center">
   <a href="https://www.josephrayar.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=21&duration=3200&pause=1000&color=1A56DB&center=true&vCenter=true&width=760&lines=M.Sc.+Engineering+(ESILV+A4)%2C+Paris+%E2%80%93+La+D%C3%A9fense;Docker+%26+DevSecOps+%C2%B7+GCP+Cloud+Infrastructure+%C2%B7+Network+Security;ICMBNT-2025+Published+Wireless+Security+Researcher;Seeking+2027+Internship+in+Cloud+%2F+Cybersecurity+(Paris+%2F+International)" alt="Joseph RAYAR Typing Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=M.Sc.+Engineering+(ESILV+A4)%2C+Paris+%E2%80%93+La+D%C3%A9fense;Docker+%26+DevSecOps+%C2%B7+GCP+Cloud+Infrastructure+%C2%B7+Network+Security;ICMBNT-2025+Published+Wireless+Security+Researcher;Seeking+2027+Internship+in+Cloud+%2F+Cybersecurity+(Paris+%2F+International)" alt="Joseph RAYAR Typing Headline" />
   </a>
 </p>
 
@@ -67,9 +67,9 @@
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Joseph-RAYAR&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5B0&fire=1A56DB&currStreakLabel=0EA5B0&sideLabels=CBD5E1&dates=94A3B8" alt="Joseph RAYAR GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Joseph-RAYAR&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=0EA5B0&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="Joseph RAYAR GitHub Streak" />
 </p>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a56db,100:0ea5b0&height=110&section=footer" alt="Footer Wave" />
-</div>
+<p align="center">
+  <img width="100%" src="./footer.svg" alt="Footer Wave" />
+</p>
