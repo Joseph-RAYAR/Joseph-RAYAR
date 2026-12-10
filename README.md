@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.josephrayar.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=M.Sc.+Engineering+(ESILV+A4)%2C+Paris+%E2%80%93+La+D%C3%A9fense;Docker+%26+DevSecOps+%C2%B7+GCP+Cloud+Infrastructure+%C2%B7+Network+Security;ICMBNT-2025+Published+Wireless+Security+Researcher;Seeking+2027+Internship+in+Cloud+%2F+Cybersecurity+(Paris+%2F+International)" alt="Joseph RAYAR Typing Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=M.Sc.+Engineering+)%2C+Paris+%E2%80%93+La+D%C3%A9fense;Docker+%26+DevSecOps+%C2%B7+GCP+Cloud+Infrastructure+%C2%B7+Network+Security;ICMBNT-2025+Published+Wireless+Security+Researcher;Seeking+2027+Internship+in+Cloud+%2F+Cybersecurity+(Paris+%2F+International)" alt="Joseph RAYAR Typing Headline" />
   </a>
 </p>
 
