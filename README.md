@@ -82,6 +82,10 @@
   <a href="https://www.credly.com/badges/4d6c7308-869b-4992-87a8-a12aa3c3b2d2/linked_in_profile" title="IBM SkillsBuild — Data Fundamentals (Verify on Credly)">
     <img src="./badges/ibm-data.png" width="138" alt="IBM Data Fundamentals Badge" />
   </a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://skillshop.credential.net/cd82ba90-be4b-4efb-8114-adbf424dadb3#acc.goj2BszK" title="Google Analytics Certified">
+    <img src="./badges/google analytics.png" width="138" alt="Google Analytics CertifiedBadge" />
+  </a>
 </p>
 
 | Credential / Badge / Degree | Issuer | Date | Verify |
