@@ -89,7 +89,7 @@
 
 | Credential / Badge / Degree | Issuer | Date | Verify |
 | :--- | :--- | :---: | :---: |
-| **M.Sc. Cybersecurity & Cloud Computing (A4)** | ESILV — Paris – La Défense | 2026 – Present | [Portfolio](https://www.josephrayar.me/education) |
+| **Master's in Cybersecurity & Cloud Computing (A4)** | ESILV — Paris – La Défense | 2026 – Present | [Portfolio](https://www.josephrayar.me/education) |
 | **AI Fundamentals: Foundations for Understanding AI** | IBM SkillsBuild (Credly) | Dec 2026 | [Credly Badge](https://www.credly.com/badges/8b04f23e-7494-40d2-b4de-67a491fe18e7/linked_in_profile) |
 | **Data Fundamentals** | IBM SkillsBuild (Credly) | Dec 2026 | [Credly Badge](https://www.credly.com/badges/4d6c7308-869b-4992-87a8-a12aa3c3b2d2/linked_in_profile) |
 | **Google Analytics Certification** | Google Digital Academy (Skillshop) | Dec 2026 | [Verify](https://skillshop.credential.net/cd82ba90-be4b-4efb-8114-adbf424dadb3) |
