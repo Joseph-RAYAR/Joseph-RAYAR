@@ -49,21 +49,20 @@
 
 ---
 
-### 🏢 Vendor Products, Cloud & Security Platforms Used
+### 🏢 Platforms, Vendor Products & Security Ecosystems Used
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_%26_Data-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild" />
-  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking Academy" />
-  <img src="https://img.shields.io/badge/Google_Cloud_Platform-Compute_Engine-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" />
-  <img src="https://img.shields.io/badge/Cloudflare-Pages_%7C_DNS_%7C_TLS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Docker-Hardened_Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Aqua_Trivy-CycloneDX_SBOM-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Aqua Security Trivy" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD_%40sha256-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/ISRO_IIRS-Cloud_GIS_%26_NMAP-F97316?style=for-the-badge&logoColor=white" alt="ISRO IIRS" />
-  <img src="https://img.shields.io/badge/Google_Skillshop-Analytics_Certified-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
-  <img src="https://img.shields.io/badge/Microsoft_Active_Directory-Systems_%26_Auth-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Active Directory" />
-  <img src="https://img.shields.io/badge/Enablers.io-Agile_%26_Scrum-7C3AED?style=for-the-badge&logoColor=white" alt="Enablers Agile" />
-  <img src="https://img.shields.io/badge/ICMBNT_2025-Research_Author-0F172A?style=for-the-badge&logoColor=white" alt="ICMBNT 2025" />
+  <a href="https://www.josephrayar.me/skills" title="IBM SkillsBuild"><img src="./vendors/ibm.svg" width="98" height="62" alt="IBM SkillsBuild" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Cisco Networking Academy"><img src="./vendors/cisco.svg" width="98" height="62" alt="Cisco Networking Academy" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Google Cloud Platform (GCP)"><img src="./vendors/gcp.svg" width="98" height="62" alt="Google Cloud Platform" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Cloudflare"><img src="./vendors/cloudflare.svg" width="98" height="62" alt="Cloudflare" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Docker"><img src="./vendors/docker.svg" width="98" height="62" alt="Docker" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Aqua Security Trivy"><img src="./vendors/trivy.svg" width="98" height="62" alt="Aqua Security Trivy" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="GitHub &amp; GitHub Actions"><img src="./vendors/github.svg" width="98" height="62" alt="GitHub &amp; GitHub Actions" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="ISRO — Indian Space Research Organisation"><img src="./vendors/isro.svg" width="98" height="62" alt="ISRO" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Google Analytics (Skillshop)"><img src="./vendors/google-analytics.svg" width="98" height="62" alt="Google Analytics" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Microsoft Windows &amp; Active Directory"><img src="./vendors/microsoft.svg" width="98" height="62" alt="Microsoft" /></a>&nbsp;&nbsp;
+  <a href="https://www.josephrayar.me/skills" title="Enablers.io (Scrum &amp; Agile)"><img src="./vendors/enablers.svg" width="98" height="62" alt="Enablers.io" /></a>
 </p>
 
 ---
